@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/meeting_100knock_web_79/static/css/main.e6c13ad2.css",
+    "main.js": "/meeting_100knock_web_79/static/js/main.8de8ea05.js",
+    "static/js/453.f1d84ceb.chunk.js": "/meeting_100knock_web_79/static/js/453.f1d84ceb.chunk.js",
+    "index.html": "/meeting_100knock_web_79/index.html",
+    "main.e6c13ad2.css.map": "/meeting_100knock_web_79/static/css/main.e6c13ad2.css.map",
+    "main.8de8ea05.js.map": "/meeting_100knock_web_79/static/js/main.8de8ea05.js.map",
+    "453.f1d84ceb.chunk.js.map": "/meeting_100knock_web_79/static/js/453.f1d84ceb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.8de8ea05.js"
+  ]
+}
